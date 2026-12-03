@@ -91,28 +91,6 @@
   ]
  },
  {
-  "name": "高德地图",
-  "category": "导航",
-  "pkg": "com.android.htmlviewer",
-  "version": "9.1.0.600087",
-  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-amap.png",
-  "size": 221226711,
-  "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am02",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am03",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am04",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am05",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am06",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am07",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am08",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am09",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am10",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am11"
-  ]
- },
- {
   "name": "工控分屏",
   "category": "车机",
   "pkg": "com.leapmotor.gkongtest",
