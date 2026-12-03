@@ -5,8 +5,8 @@
   "pkg": "com.mycaros.play",
   "version": "0.2.19",
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-mycaros.png",
-  "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/mycaros-0.2.19.apk",
-  "url2": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/MyCarOS.apk",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/MyCarOS.apk",
+  "url2": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/mycaros-0.2.19.apk",
   "size": 4362172
  },
  {
@@ -15,8 +15,8 @@
   "pkg": "com.mydesktop.tools",
   "version": "1.0.2",
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-paopao.png",
-  "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/paopao-tools-1.0.2.apk",
-  "url2": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/%E8%B7%91%E8%B7%91%E5%B7%A5%E5%85%B7%E7%AE%B1.apk",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/%E8%B7%91%E8%B7%91%E5%B7%A5%E5%85%B7%E7%AE%B1.apk",
+  "url2": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/paopao-tools-1.0.2.apk",
   "size": 7046122
  }
 ]
