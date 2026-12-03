@@ -177,5 +177,68 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/cp/cp02"
   ],
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-cp.png"
+ },
+ {
+  "name": "CarUp",
+  "category": "实用工具",
+  "pkg": "com.carup.car",
+  "version": "5.0",
+  "size": 6111663,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-carup.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/carup-5.0.apk"
+ },
+ {
+  "name": "菱粉工具箱",
+  "category": "实用工具",
+  "pkg": "com.lingfans.davik.adbtools",
+  "version": "v2026091900",
+  "size": 15801682,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-lingfans.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/lingfans-tools.apk"
+ },
+ {
+  "name": "网页电视",
+  "category": "影视视频",
+  "pkg": "xiao.bu.tv",
+  "version": "1.8.2",
+  "size": 3803848,
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/webtv-1.8.2.apk"
+ },
+ {
+  "name": "HGTV",
+  "category": "影视视频",
+  "pkg": "com.hgtv.star",
+  "version": "1.3.9.3",
+  "size": 3796542,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-hgtv.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/hgtv-1.3.9.3.apk"
+ },
+ {
+  "name": "搜剧TV",
+  "category": "影视视频",
+  "pkg": "com.baipiaozhe.tv",
+  "version": "0.2.13",
+  "size": 2896821,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-souju.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/souju-tv-0.2.13.apk"
+ },
+ {
+  "name": "百度地图精简版",
+  "category": "导航",
+  "pkg": "com.baidu.naviauto",
+  "version": "22.1.3.64",
+  "size": 169380894,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bdmap.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd08"
+  ]
  }
 ]
