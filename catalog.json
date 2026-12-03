@@ -158,5 +158,17 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c5500076b6542c1948f130b72bf4d9d50290c54d/ds/ds01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c5500076b6542c1948f130b72bf4d9d50290c54d/ds/ds02"
   ]
+ },
+ {
+  "name": "CarPlus车机版",
+  "category": "实用工具",
+  "pkg": "com.carplus.vehicle",
+  "version": "3.7.0",
+  "size": 40315217,
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@47c77fc9b1729f0fd9d48c12881a30c82b0af34c/cp/cp00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@47c77fc9b1729f0fd9d48c12881a30c82b0af34c/cp/cp01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@47c77fc9b1729f0fd9d48c12881a30c82b0af34c/cp/cp02"
+  ]
  }
 ]
