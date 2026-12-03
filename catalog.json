@@ -140,7 +140,8 @@
   "pkg": "top.eiyooooo.easycontrol.app",
   "version": "1.6.2",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/easycontrol-v162.apk",
-  "size": 2787278
+  "size": 2787278,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-yk.png"
  },
  {
   "name": "应用管家·公签版",
