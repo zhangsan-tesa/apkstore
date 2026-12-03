@@ -120,5 +120,13 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gkong.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/gkong-split-v235.apk",
   "size": 2392295
+ },
+ {
+  "name": "乐盯补盲助手",
+  "category": "驾驶辅助",
+  "pkg": "com.leaplay.blindassistant",
+  "version": "0.79",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/leaplay-blind-v079.apk",
+  "size": 3053445
  }
 ]
