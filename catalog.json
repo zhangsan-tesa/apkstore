@@ -34,8 +34,18 @@
   "pkg": "com.tencent.qqlive",
   "version": "9.04.95.32581",
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-tencent.png",
-  "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/tencent-video-9.04.95.apk",
-  "size": 164824733
+  "size": 164824733,
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv0",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv1",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv2",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv3",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv4",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv5",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv6",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv7",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv8"
+  ]
  },
  {
   "name": "零居音乐",
