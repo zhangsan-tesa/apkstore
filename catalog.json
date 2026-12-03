@@ -54,5 +54,56 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-leapcalpy.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@2ea2ed2a2329eb8873efa9f83f06b0422437f21c/leapcalpy-v35-debug.apk",
   "size": 4325451
+ },
+ {
+  "name": "后排应用坞",
+  "category": "车机",
+  "pkg": "com.kang.rearsetup",
+  "version": "1.1",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/rear-setup-v1.1.apk",
+  "size": 144129
+ },
+ {
+  "name": "腾讯地图车机版",
+  "category": "导航",
+  "pkg": "com.tencent.wecarnavi",
+  "version": "9.11.0.159",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-txmap.png",
+  "size": 195824467,
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/tx/tx10"
+  ]
+ },
+ {
+  "name": "高德地图",
+  "category": "导航",
+  "pkg": "com.android.htmlviewer",
+  "version": "9.1.0.600087",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-amap.png",
+  "size": 221226711,
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am10",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am11"
+  ]
  }
 ]
