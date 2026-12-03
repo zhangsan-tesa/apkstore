@@ -14,9 +14,12 @@
   "category": "游戏",
   "pkg": "com.android.game",
   "version": "2.0.006",
-  "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/my-game-2.0.006.apk",
   "size": 35274972,
-  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-game.png"
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-game.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b662f1b08876cb4d5fe7b5491c78097542f1be2c/mg/gm00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b662f1b08876cb4d5fe7b5491c78097542f1be2c/mg/gm01"
+  ]
  },
  {
   "name": "腾讯视频",
@@ -43,8 +46,11 @@
   "pkg": "com.kuwo.music",
   "version": "12",
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-lingju.png",
-  "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/lingju-music-12.apk",
-  "size": 31901930
+  "size": 31901930,
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b662f1b08876cb4d5fe7b5491c78097542f1be2c/mg/lj00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b662f1b08876cb4d5fe7b5491c78097542f1be2c/mg/lj01"
+  ]
  },
  {
   "name": "leapcalpy",
