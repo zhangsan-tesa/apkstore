@@ -25,6 +25,7 @@
   "pkg": "com.android.game",
   "version": "2.0.006",
   "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/my-game-2.0.006.apk",
-  "size": 35274972
+  "size": 35274972,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-game.png"
  }
 ]
