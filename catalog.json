@@ -1,15 +1,5 @@
 [
  {
-  "name": "MyCarOS",
-  "category": "车机",
-  "pkg": "com.mycaros.play",
-  "version": "0.2.19",
-  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-mycaros.png",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/MyCarOS.apk",
-  "url2": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/mycaros-0.2.19.apk",
-  "size": 4362172
- },
- {
   "name": "跑跑工具箱",
   "category": "工具",
   "pkg": "com.mydesktop.tools",
@@ -55,5 +45,14 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-lingju.png",
   "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/lingju-music-12.apk",
   "size": 31901930
+ },
+ {
+  "name": "leapcalpy",
+  "category": "车机",
+  "pkg": "com.mycaros.play",
+  "version": "0.2.19-A10",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-leapcalpy.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/leapcalpy-v35.apk",
+  "size": 4325449
  }
 ]
