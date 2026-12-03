@@ -55,5 +55,13 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-lingju.png",
   "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/lingju-music-12.apk",
   "size": 31901930
+ },
+ {
+  "name": "测速素材",
+  "category": "测试",
+  "pkg": "test.speed",
+  "version": "1",
+  "size": 18874368,
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@c6fc52d9c2c9f96785d2a1223577490bc60af4ab/tv/tv0"
  }
 ]
