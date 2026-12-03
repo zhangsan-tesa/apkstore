@@ -111,5 +111,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am10",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@749727e8714cdbb1ec7d322ff01a141fe7464174/am/am11"
   ]
+ },
+ {
+  "name": "工控分屏",
+  "category": "车机",
+  "pkg": "com.leapmotor.gkongtest",
+  "version": "1.9.16-v235",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gkong.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/gkong-split-v235.apk",
+  "size": 2392295
  }
 ]
