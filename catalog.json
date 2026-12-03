@@ -105,7 +105,8 @@
   "pkg": "com.leaplay.blindassistant",
   "version": "0.79",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/leaplay-blind-v079.apk",
-  "size": 3053445
+  "size": 3053445,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-leaplay.png"
  },
  {
   "name": "影视仓",
@@ -116,7 +117,8 @@
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ys/ys00",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ys/ys01"
-  ]
+  ],
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ys.png"
  },
  {
   "name": "汽水音乐",
@@ -129,7 +131,8 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ys/qs01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ys/qs02",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ys/qs03"
-  ]
+  ],
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-qs.png"
  },
  {
   "name": "易控车机版",
@@ -145,7 +148,8 @@
   "pkg": "com.yunpan.appmanage",
   "version": "1.8.5",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/appmanage-185.apk",
-  "size": 17545143
+  "size": 17545143,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-appmanage.png"
  },
  {
   "name": "大师兄影视",
@@ -157,7 +161,8 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ds/ds00",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ds/ds01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/ds/ds02"
-  ]
+  ],
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ds.png"
  },
  {
   "name": "CarPlus车机版",
@@ -169,6 +174,7 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/cp/cp00",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/cp/cp01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/cp/cp02"
-  ]
+  ],
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-cp.png"
  }
 ]
