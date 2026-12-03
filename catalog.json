@@ -2,6 +2,7 @@
  {
   "name": "MyCarOS",
   "category": "车机",
+  "pkg": "com.mycaros.play",
   "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/mycaros-0.2.19.apk",
   "url2": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/MyCarOS.apk",
   "size": 4362172
@@ -9,6 +10,7 @@
  {
   "name": "跑跑工具箱",
   "category": "工具",
+  "pkg": "com.mydesktop.tools",
   "url": "https://github.com/zhangsan-tesa/apkstore/releases/download/v1/paopao-tools-1.0.2.apk",
   "url2": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/%E8%B7%91%E8%B7%91%E5%B7%A5%E5%85%B7%E7%AE%B1.apk",
   "size": 7046122
