@@ -240,5 +240,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd07",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd08"
   ]
+ },
+ {
+  "name": "安装工具",
+  "category": "实用工具",
+  "pkg": "com.installtool.paopao",
+  "version": "1.0.0",
+  "size": 829404,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-installtool.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/install-tool-1.0.0.apk"
  }
 ]
