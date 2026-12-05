@@ -258,5 +258,14 @@
   "size": 5319694,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-nav.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/nav-light-3.1.0.apk"
+ },
+ {
+  "name": "OpenHC",
+  "category": "车机",
+  "pkg": "io.github.gcbond.openhc",
+  "version": "0.3.0",
+  "size": 11507454,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-openhc.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/openhc-0.3.0.apk"
  }
 ]
