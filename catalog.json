@@ -267,5 +267,18 @@
   "size": 11507454,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-openhc.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/openhc-0.3.0.apk"
+ },
+ {
+  "name": "VLC",
+  "category": "影视视频",
+  "pkg": "org.videolan.vlc",
+  "version": "3.6.5",
+  "size": 47300999,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-vlc.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl02"
+  ]
  }
 ]
