@@ -280,5 +280,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl02"
   ]
+ },
+ {
+  "name": "零零柒宠",
+  "category": "车机",
+  "pkg": "com.leapmoto.ogleallq",
+  "version": "1.1.40059_zh",
+  "size": 13410180,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-llq.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/llq-pet-40051.apk"
  }
 ]
