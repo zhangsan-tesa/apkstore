@@ -319,5 +319,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/dy/dy01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/dy/dy02"
   ]
+ },
+ {
+  "name": "MyCarOS投屏",
+  "category": "车机",
+  "pkg": "com.oglea.topology",
+  "version": "2.2.0 免费版",
+  "size": 2143829,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-mccast.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/mycaros-cast-2.2.0.apk"
  }
 ]
