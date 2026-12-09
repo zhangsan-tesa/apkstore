@@ -29,15 +29,15 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-tencent.png",
   "size": 164824733,
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv0",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv1",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv2",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv3",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv4",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv5",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv6",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv7",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tv/tv8"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tv/tv08"
   ]
  },
  {
@@ -77,17 +77,17 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-txmap.png",
   "size": 195824467,
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx02",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx03",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx04",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx05",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx06",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx07",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx08",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx09",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@571f0051a79c49e87bf3a7b459f83f0dd7cb51b8/tx/tx10"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx10"
   ]
  },
  {
@@ -230,15 +230,15 @@
   "size": 169380894,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bdmap.png",
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd02",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd03",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd04",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd05",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd06",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd07",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70067a110033c5ba57ef27051d2d60e8e45a2fa0/bd/bd08"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/bd/bd08"
   ]
  },
  {
@@ -276,9 +276,9 @@
   "size": 47300999,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-vlc.png",
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@70e66cc6ee397026f592e5c1694df318bab52e08/vl/vl02"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/vl/vl00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/vl/vl01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/vl/vl02"
   ]
  },
  {
@@ -298,13 +298,13 @@
   "size": 115551232,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wp.png",
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp02",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp03",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp04",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp05",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp06"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/wp/wp06"
   ]
  },
  {
@@ -315,9 +315,9 @@
   "size": 47928182,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-dy.png",
   "chunks": [
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy00",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy01",
-   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy02"
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/dy/dy00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/dy/dy01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/dy/dy02"
   ]
  }
 ]
