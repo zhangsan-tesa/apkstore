@@ -306,5 +306,18 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp05",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp06"
   ]
+ },
+ {
+  "name": "抖音车机版",
+  "category": "影视视频",
+  "pkg": "com.ss.android.ugc.aweme",
+  "version": "9.9.1903 横屏",
+  "size": 47928182,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-dy.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@b0f6388284ae8273431df1110ba51660713b03f0/dy/dy02"
+  ]
  }
 ]
