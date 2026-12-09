@@ -254,10 +254,10 @@
   "name": "红绿灯领航",
   "category": "导航",
   "pkg": "com.mojoxing.light",
-  "version": "3.1.0",
-  "size": 5319694,
+  "version": "3.1.0 解锁版",
+  "size": 5413331,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-nav.png",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/nav-light-3.1.0.apk"
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/nav-light-3.1.0-vip.apk"
  },
  {
   "name": "OpenHC",
