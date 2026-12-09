@@ -289,5 +289,22 @@
   "size": 13410180,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-llq.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/llq-pet-40051.apk"
+ },
+ {
+  "name": "壁纸引擎",
+  "category": "实用工具",
+  "pkg": "io.wallpaperengine.weclient",
+  "version": "2.5.28",
+  "size": 115551232,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wp.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@861fe8e03ba58c7b2a56a3a8dec43fb1a81c42e2/wp/wp06"
+  ]
  }
 ]
