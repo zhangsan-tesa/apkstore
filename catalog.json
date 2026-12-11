@@ -617,5 +617,42 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot03",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot04"
   ]
+ },
+ {
+  "name": "腾讯欢乐斗地主",
+  "category": "游戏",
+  "pkg": "com.qqgame.hlddz",
+  "version": "8.058.018",
+  "size": 490859454,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ddz.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz10",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz11",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz12",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz13",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz14",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz15",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz16",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz17",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz18",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz19",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz20",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz21",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz22",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz23",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz24",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz25",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz26"
+  ]
  }
 ]
