@@ -328,5 +328,14 @@
   "size": 2143829,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-mccast.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/mycaros-cast-2.2.0.apk"
+ },
+ {
+  "name": "雾林桌面",
+  "category": "车机",
+  "pkg": "top.oglea.forestdesktop",
+  "version": "2.3",
+  "size": 938811,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-forest.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/forest-desktop-2.3.apk"
  }
 ]
