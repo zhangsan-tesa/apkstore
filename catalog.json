@@ -492,5 +492,103 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy02",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy03"
   ]
+ },
+ {
+  "name": "ES文件浏览器",
+  "category": "实用工具",
+  "pkg": "com.estrongs.android.pop",
+  "version": "4.4.3.9",
+  "size": 66742272,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-es.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@88adcec4e7df4b561c94411c11133639017ba0c3/es/es00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@88adcec4e7df4b561c94411c11133639017ba0c3/es/es01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@88adcec4e7df4b561c94411c11133639017ba0c3/es/es02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@88adcec4e7df4b561c94411c11133639017ba0c3/es/es03"
+  ]
+ },
+ {
+  "name": "微信",
+  "category": "实用工具",
+  "pkg": "com.tencent.mm",
+  "version": "8.0.80",
+  "size": 286413824,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wechat.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat10",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat11",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat12",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat13",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat14",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat15"
+  ]
+ },
+ {
+  "name": "QQ",
+  "category": "实用工具",
+  "pkg": "com.tencent.mobileqq",
+  "version": "9.2.75",
+  "size": 403836928,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-qq.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq10",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq11",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq12",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq13",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq14",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq15",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq16",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq17",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq18",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq19",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq20",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq21"
+  ]
+ },
+ {
+  "name": "Chrome 浏览器",
+  "category": "实用工具",
+  "pkg": "com.android.chrome",
+  "version": "157.0.8103.14",
+  "size": 291707904,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-chrome.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome09",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome10",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome11",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome12",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome13",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome14",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome15"
+  ]
  }
 ]
