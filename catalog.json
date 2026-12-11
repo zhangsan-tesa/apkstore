@@ -602,5 +602,20 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@780fb3b805b2b56fb14a773c4313e3fa44b61984/gold/gold00",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@780fb3b805b2b56fb14a773c4313e3fa44b61984/gold/gold01"
   ]
+ },
+ {
+  "name": "保卫萝卜",
+  "category": "游戏",
+  "pkg": "com.carrot.carrotfantasy",
+  "version": "2.0.19",
+  "size": 90458326,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-carrot.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@499ffd74b5d9dbd3a5b78a104edbb2ced1be7aef/carrot/carrot04"
+  ]
  }
 ]
