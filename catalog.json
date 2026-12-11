@@ -337,5 +337,160 @@
   "size": 938787,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-forest.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/forest-desktop-2.3-renamed.apk"
+ },
+ {
+  "name": "小柚子影视",
+  "category": "影视视频",
+  "pkg": "com.huanshouluhy.book.eouyx",
+  "version": "4.3.4 去广告",
+  "size": 70486272,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-xyz.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/xyz/xyz00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/xyz/xyz01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/xyz/xyz02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/xyz/xyz03"
+  ]
+ },
+ {
+  "name": "电影天堂",
+  "category": "影视视频",
+  "pkg": "cc.vod.film",
+  "version": "2.1.2",
+  "size": 34085888,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-dytt.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/dytt/dytt00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/dytt/dytt01"
+  ]
+ },
+ {
+  "name": "歌词伴侣",
+  "category": "音乐音频",
+  "pkg": "com.zuoqirun.lyricscompanion",
+  "version": "20261110",
+  "size": 9511433,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-lyrics.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/lyrics-companion-20261110.apk"
+ },
+ {
+  "name": "沐丰影视",
+  "category": "影视视频",
+  "pkg": "com.dhyssj.fmtv",
+  "version": "2.4.7",
+  "size": 31990749,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-mfys.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/mfys/mfys00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/mfys/mfys01"
+  ]
+ },
+ {
+  "name": "眸音",
+  "category": "音乐音频",
+  "pkg": "com.mouyin.app",
+  "version": "1.5.31",
+  "size": 29675520,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-moyin.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/moyin/moyin00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/moyin/moyin01"
+  ]
+ },
+ {
+  "name": "听海",
+  "category": "音乐音频",
+  "pkg": "com.tinghai.music",
+  "version": "3.0.5",
+  "size": 14888561,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-tinghai.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/tinghai-3.0.5.apk"
+ },
+ {
+  "name": "IKUN Music",
+  "category": "音乐音频",
+  "pkg": "com.ikunshare.music.mobile",
+  "version": "1.8.3",
+  "size": 24538569,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ikun.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/ikun/ikun00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/ikun/ikun01"
+  ]
+ },
+ {
+  "name": "网易爆米花",
+  "category": "影视视频",
+  "pkg": "com.netease.filmlytv",
+  "version": "1.8.0.0219",
+  "size": 54212823,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bmh.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bmh/bmh00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bmh/bmh01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bmh/bmh02"
+  ]
+ },
+ {
+  "name": "飞牛TV",
+  "category": "影视视频",
+  "pkg": "com.trim.media",
+  "version": "1.0.0",
+  "size": 55058670,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-fnn.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/fnn/fnn00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/fnn/fnn01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/fnn/fnn02"
+  ]
+ },
+ {
+  "name": "波点音乐",
+  "category": "音乐音频",
+  "pkg": "cn.wenyu.bodian",
+  "version": "5.3.0",
+  "size": 132110336,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bodian.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian06"
+  ]
+ },
+ {
+  "name": "Apple Music",
+  "category": "音乐音频",
+  "pkg": "com.apple.android.music",
+  "version": "4.9.5",
+  "size": 141977600,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-apple.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@1fec287535b87ebd9ac27feaef9d4a2e2fecc227/apple/apple07"
+  ]
+ },
+ {
+  "name": "网易云音乐",
+  "category": "音乐音频",
+  "pkg": "com.netease.cloudmusic.iot",
+  "version": "6.2.81",
+  "size": 74321152,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wyy.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy03"
+  ]
  }
 ]
