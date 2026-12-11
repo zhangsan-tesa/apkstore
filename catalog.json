@@ -332,10 +332,10 @@
  {
   "name": "雾林桌面",
   "category": "车机",
-  "pkg": "top.oglea.forestdesktop",
+  "pkg": "top.forestdesktop",
   "version": "2.3",
-  "size": 938811,
+  "size": 938787,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-forest.png",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/forest-desktop-2.3.apk"
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/forest-desktop-2.3-renamed.apk"
  }
 ]
