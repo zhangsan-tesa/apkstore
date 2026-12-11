@@ -590,5 +590,17 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome14",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome15"
   ]
+ },
+ {
+  "name": "黄金矿工",
+  "category": "游戏",
+  "pkg": "com.newbee.gold.vivo",
+  "version": "2.0",
+  "size": 34699856,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gold.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@780fb3b805b2b56fb14a773c4313e3fa44b61984/gold/gold00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@780fb3b805b2b56fb14a773c4313e3fa44b61984/gold/gold01"
+  ]
  }
 ]
