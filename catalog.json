@@ -62,14 +62,6 @@
   "size": 4325451
  },
  {
-  "name": "后排应用坞",
-  "category": "车机",
-  "pkg": "com.kang.rearsetup",
-  "version": "1.1",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/rear-setup-v1.1.apk",
-  "size": 144129
- },
- {
   "name": "腾讯地图车机版",
   "category": "导航",
   "pkg": "com.tencent.wecarnavi",
@@ -89,15 +81,6 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx09",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@716aca49b134b6c2f77bda477c2decad0c78f336/tx/tx10"
   ]
- },
- {
-  "name": "工控分屏",
-  "category": "车机",
-  "pkg": "com.leapmotor.gkongtest",
-  "version": "1.9.16-v235",
-  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gkong.png",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/gkong-split-v235.apk",
-  "size": 2392295
  },
  {
   "name": "乐盯补盲助手",
