@@ -326,7 +326,7 @@
   "category": "影视视频",
   "pkg": "com.huanshouluhy.book.eouyx",
   "version": "4.3.4 去广告",
-  "size": 70486272,
+  "size": 70420814,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-xyz.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/xyz/xyz00",
@@ -340,7 +340,7 @@
   "category": "影视视频",
   "pkg": "cc.vod.film",
   "version": "2.1.2",
-  "size": 34085888,
+  "size": 34066544,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-dytt.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/dytt/dytt00",
@@ -373,7 +373,7 @@
   "category": "音乐音频",
   "pkg": "com.mouyin.app",
   "version": "1.5.31",
-  "size": 29675520,
+  "size": 29703840,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-moyin.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/moyin/moyin00",
@@ -394,7 +394,7 @@
   "category": "音乐音频",
   "pkg": "com.ikunshare.music.mobile",
   "version": "1.8.3",
-  "size": 24538569,
+  "size": 24538629,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ikun.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/ikun/ikun00",
@@ -406,7 +406,7 @@
   "category": "影视视频",
   "pkg": "com.netease.filmlytv",
   "version": "1.8.0.0219",
-  "size": 54212823,
+  "size": 54259991,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bmh.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bmh/bmh00",
@@ -419,7 +419,7 @@
   "category": "影视视频",
   "pkg": "com.trim.media",
   "version": "1.0.0",
-  "size": 55058670,
+  "size": 55088686,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-fnn.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/fnn/fnn00",
@@ -432,7 +432,7 @@
   "category": "音乐音频",
   "pkg": "cn.wenyu.bodian",
   "version": "5.3.0",
-  "size": 132110336,
+  "size": 132104430,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-bodian.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/bodian/bodian00",
@@ -449,7 +449,7 @@
   "category": "音乐音频",
   "pkg": "com.apple.android.music",
   "version": "4.9.5",
-  "size": 141977600,
+  "size": 141937715,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-apple.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@b478de581e51cb008842bdc71213ba94beb9bca1/apple/apple00",
@@ -467,7 +467,7 @@
   "category": "音乐音频",
   "pkg": "com.netease.cloudmusic.iot",
   "version": "6.2.81",
-  "size": 74321152,
+  "size": 74347825,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wyy.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@ec7dd6c1e665f815d4e7e4bcc7740adba441149f/wyy/wyy00",
@@ -481,7 +481,7 @@
   "category": "实用工具",
   "pkg": "com.estrongs.android.pop",
   "version": "4.4.3.9",
-  "size": 66742272,
+  "size": 66780912,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-es.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@88adcec4e7df4b561c94411c11133639017ba0c3/es/es00",
@@ -495,7 +495,7 @@
   "category": "实用工具",
   "pkg": "com.tencent.mm",
   "version": "8.0.80",
-  "size": 286413824,
+  "size": 286320088,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-wechat.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@9a9796249cd88217710088e7be4feafd7e3a138e/wechat/wechat00",
@@ -521,7 +521,7 @@
   "category": "实用工具",
   "pkg": "com.tencent.mobileqq",
   "version": "9.2.75",
-  "size": 403836928,
+  "size": 403847959,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-qq.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/qq/qq00",
@@ -553,7 +553,7 @@
   "category": "实用工具",
   "pkg": "com.android.chrome",
   "version": "157.0.8103.14",
-  "size": 291707904,
+  "size": 291702558,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-chrome.png",
   "chunks": [
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@096e1b362425a3475c811c735ef15d32cd538b61/chrome/chrome00",
