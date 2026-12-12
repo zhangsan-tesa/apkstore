@@ -637,5 +637,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz25",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@e52c92110c14a358b2770a2604e078f97dfb483c/ddz/ddz26"
   ]
+ },
+ {
+  "name": "应用管家",
+  "category": "车机",
+  "pkg": "com.leapmotoluola",
+  "version": "2026.12.12",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gjbox.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@d202819503c54483564d9154ecf9c873d84f800f/gjbox-lite.apk",
+  "size": 1837353
  }
 ]
