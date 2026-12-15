@@ -646,5 +646,70 @@
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-gjbox.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@d202819503c54483564d9154ecf9c873d84f800f/gjbox-lite.apk",
   "size": 1837353
+ },
+ {
+  "name": "西瓜视频",
+  "category": "影视视频",
+  "pkg": "com.ss.android.article.video",
+  "version": "10.6.8",
+  "size": 86920192,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-xigua.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@d18f6be477eb8bb1518105d86ee85723cab84a9a/xigua/xigua00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@d18f6be477eb8bb1518105d86ee85723cab84a9a/xigua/xigua01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@d18f6be477eb8bb1518105d86ee85723cab84a9a/xigua/xigua02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@d18f6be477eb8bb1518105d86ee85723cab84a9a/xigua/xigua03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@d18f6be477eb8bb1518105d86ee85723cab84a9a/xigua/xigua04"
+  ]
+ },
+ {
+  "name": "同花顺",
+  "category": "实用工具",
+  "pkg": "com.hexin.plat.android",
+  "version": "11.64.07",
+  "size": 175970304,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-ths.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths07",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths08",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/ths/ths09"
+  ]
+ },
+ {
+  "name": "LocalSend",
+  "category": "实用工具",
+  "pkg": "org.localsend.localsend_app",
+  "version": "1.17.0",
+  "size": 17491108,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-localsend.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@a91fb767e49b475806bc91d3a71b27ad5b34d9ca/localsend-1.17.0.apk"
+ },
+ {
+  "name": "Via 浏览器",
+  "category": "实用工具",
+  "pkg": "mark.via",
+  "version": "7.2.1",
+  "size": 2616411,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-via.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@a91fb767e49b475806bc91d3a71b27ad5b34d9ca/via-7.2.1.apk"
+ },
+ {
+  "name": "XRecorder",
+  "category": "实用工具",
+  "pkg": "videoeditor.videorecorder.screenrecorder",
+  "version": "2.3.6.6",
+  "size": 30827601,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-xrec.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/xrec/xrec00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/xrec/xrec01"
+  ]
  }
 ]
