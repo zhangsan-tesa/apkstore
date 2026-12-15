@@ -711,5 +711,28 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/xrec/xrec00",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@874213a0e4807aa79cc7f1bebce370082a55c718/xrec/xrec01"
   ]
+ },
+ {
+  "name": "Endless ABC",
+  "category": "儿童",
+  "pkg": "com.originatorkids.EndlessAlphabet",
+  "version": "3.0.0",
+  "size": 66908365,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-abc.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@1ecf66afff94f25ae24d9574263fe14fda3103a6/abc/abc00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@1ecf66afff94f25ae24d9574263fe14fda3103a6/abc/abc01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@1ecf66afff94f25ae24d9574263fe14fda3103a6/abc/abc02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@1ecf66afff94f25ae24d9574263fe14fda3103a6/abc/abc03"
+  ]
+ },
+ {
+  "name": "NewPipe",
+  "category": "影视视频",
+  "pkg": "org.schabi.newpipe",
+  "version": "0.29.1",
+  "size": 11507122,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-newpipe.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@8ac3336d6dc72ae71da695532b0404fd7e527b1e/newpipe-0.29.1.apk"
  }
 ]
