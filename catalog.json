@@ -734,5 +734,14 @@
   "size": 11507122,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-newpipe.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@8ac3336d6dc72ae71da695532b0404fd7e527b1e/newpipe-0.29.1.apk"
+ },
+ {
+  "name": "Carlink",
+  "category": "手机互联",
+  "pkg": "com.leapmotor.ucarhu",
+  "version": "B11-0.4.7",
+  "size": 11764394,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-carlink.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@a46222613d0432542ccc36856a550e7d4b5ace9c/carlink-0.4.7.apk"
  }
 ]
