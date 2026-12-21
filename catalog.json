@@ -744,5 +744,32 @@
   "size": 11764394,
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-carlink.png",
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@a46222613d0432542ccc36856a550e7d4b5ace9c/carlink-0.4.7.apk"
+ },
+ {
+  "name": "File Manager +",
+  "category": "实用工具",
+  "pkg": "com.alphainventor.filemanager",
+  "version": "3.8.3",
+  "size": 23907532,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-fm.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/fm/fm00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/fm/fm01"
+  ]
+ },
+ {
+  "name": "RuStore",
+  "category": "实用工具",
+  "pkg": "ru.vk.store",
+  "version": "1.82.0.2",
+  "size": 92274688,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-rustore.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore04"
+  ]
  }
 ]
