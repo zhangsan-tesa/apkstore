@@ -771,5 +771,18 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore03",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@6159761d538fff7131eddb9115d1a8e352439a40/rustore/rustore04"
   ]
+ },
+ {
+  "name": "喜马拉雅",
+  "category": "音乐音频",
+  "pkg": "com.ximalaya.ting.android.car",
+  "version": "7.3.3.06",
+  "size": 42961183,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-xmly.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@581f5e9cdeace77a77efee124781332b6900a440/xmly/xmly00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@581f5e9cdeace77a77efee124781332b6900a440/xmly/xmly01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@581f5e9cdeace77a77efee124781332b6900a440/xmly/xmly02"
+  ]
  }
 ]
