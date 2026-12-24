@@ -793,5 +793,23 @@
   "size": 9335132,
   "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@2c02584a82f7ca2ee89f5fbe6de5e1119c43c808/quark-tv-2.9.1759.apk",
   "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-quark.png"
+ },
+ {
+  "name": "酷狗音乐车机版",
+  "category": "音乐音频",
+  "pkg": "com.kugou.android.auto",
+  "version": "6.1.4",
+  "size": 142596809,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-kg.png",
+  "chunks": [
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@d4f9a7ddc7970328e772cbea06c9b03fa4bba49c/kg/kg00",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@d4f9a7ddc7970328e772cbea06c9b03fa4bba49c/kg/kg01",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore4@d4f9a7ddc7970328e772cbea06c9b03fa4bba49c/kg/kg02",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@600928f7f75c9584853b2637d2e9dbed12e08886/kg/kg03",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@600928f7f75c9584853b2637d2e9dbed12e08886/kg/kg04",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@77a4b349787bc640097fc412282c73fc8020cca7/kg/kg05",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@77a4b349787bc640097fc412282c73fc8020cca7/kg/kg06",
+   "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore2@91359568c4adc6f586e86417e829ba8e58373cd8/kg/kg07"
+  ]
  }
 ]
