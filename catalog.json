@@ -246,10 +246,10 @@
   "name": "OpenHC",
   "category": "车机",
   "pkg": "io.github.gcbond.openhc",
-  "version": "0.3.0",
-  "size": 11507454,
-  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-openhc.png",
-  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/openhc-0.3.0.apk"
+  "version": "0.4.0-android4",
+  "size": 6423552,
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-openhc2.png",
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@2c02584a82f7ca2ee89f5fbe6de5e1119c43c808/openhc-0.4.0.apk"
  },
  {
   "name": "VLC",
@@ -784,5 +784,14 @@
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@581f5e9cdeace77a77efee124781332b6900a440/xmly/xmly01",
    "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore3@581f5e9cdeace77a77efee124781332b6900a440/xmly/xmly02"
   ]
+ },
+ {
+  "name": "夸克网盘",
+  "category": "实用工具",
+  "pkg": "com.quark.yun.tv",
+  "version": "2.9.1759",
+  "size": 9335132,
+  "url": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@2c02584a82f7ca2ee89f5fbe6de5e1119c43c808/quark-tv-2.9.1759.apk",
+  "icon": "https://gcore.jsdelivr.net/gh/zhangsan-tesa/apkstore@main/icon-quark.png"
  }
 ]
